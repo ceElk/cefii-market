@@ -1,0 +1,10 @@
+{
+  "name": "moonpluto/gestion-formation",
+  "description": "Projet MVC PHP formation",
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  },
+  "require": {}
+}
